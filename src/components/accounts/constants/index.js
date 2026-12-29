@@ -51,8 +51,8 @@ const contentTypeOptions = [
   },
   {
     id: 2,
-    label: 'application/x-www-form-url-encoded',
-    value: 'application/x-www-form-url-encoded',
+    label: 'application/x-www-form-urlencoded',
+    value: 'application/x-www-form-urlencoded',
   },
 ];
 const resourceOptions = [
